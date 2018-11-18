@@ -61,7 +61,7 @@ Facilitará la lectura, escritura, la parte oral y la de comprensión de las len
    * Frases
    * Vestimenta
    * Familia
-* Verduras
-* Verbos
-* Cuerpo humano
-* Otros
+   * Verduras
+   * Verbos
+   * Cuerpo humano
+   * Otros
