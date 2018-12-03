@@ -1,6 +1,6 @@
 # NOMBRE LARGO
 
-Herramienta de apoyo para complementar el aprendizaje de las lenguas indígenas de Oaxaca.
+Herramienta de apoyo para complementar el aprendizaje de las lenguas indígenas de Oaxaca
 
 # NOMBRE CORTO
 
@@ -11,6 +11,7 @@ Naná-chi (Yo sé)
 Las lenguas indígenas se encuentran en peligro de desaparecer, según los datos estadísticos de Inegi la tasa de desaparición es más o menos una cada dos semanas. Algunas desaparecen al instante, al morir el único hablante de la lengua.
 
 A continuación se muestra el número de habitantes de algunas de las lenguas originarias del estado de Oaxaca:
+
 ![](https://github.com/R11M11R/LenguasOaxaca/blob/master/Tabla.PNG)
 
 Las lenguas  que cuentan con un  mayor  número  de  hablantes son:  el náhuatl  con  un  1,376,000,  maya  con  759,000,  mixteco  y  zapoteco con  400,000 hablantes en el país.
@@ -24,8 +25,11 @@ Se estima que la población indígena mexicana era del 60% en el siglo XIX, del 
 La comunicación es muy importante para poder expresarse, en Oaxaca hay muchas leguas y diferentes formas de expresión, en las lenguas hay muchas variantes y las personas de  diferentes regiones muchas veces se les dificulta comunicarse entre sí. Hay personas que salieron de su localidad desde muy temprana edad, en algunas ocasiones quieren recordar la forma en como se dice y se escribe una palabra en su lengua natal o en alguna ocasión regresan a su lugar de origen y quieren comunicarse con las personas de la localidad pero no se acuerdan o no saben completamente lo que podrían decir para poder saludarse.
  
 En la actualidad Oaxaca es uno de los estados con mayor crecimiento turístico, algunas zonas turísticas se encuentran en las localidades de Oaxaca, los turistas visitan el lugar pero en cierto modo no tienen idea de cómo comunicarse con las personas de la localidad, ya que algunos de ellos no saben hablar bien el español.
+
 Con la creación de una aplicación web en la que las personas del estado de Oaxaca puedan compartir sus conocimientos de su lengua materna y así otras personas puedan aprender la forma en la que se comunican las comunidades de Oaxaca sería de gran ayuda, tanto para la preservación de dicha lengua como la de ayudar a personas de otras comunidades a comunicarse y no solo eso, esto podría ayudar a los turistas a comunicarse con las personas de las comunidades.
+
 La aplicación web a desarrollar contribuirá para el fortalecimiento de las lenguas indígenas de Oaxaca, permitirá que otras comunidades puedan aprender dichas lenguas indígenas.
+
 Con los datos obtenidos, estos podrán ser utilizados para complementar otros trabajos, podrán ser utilizados para la producción de videos animados para la enseñanza a niños, jóvenes y adultos, entre otras cosas.
 Facilitará la lectura, escritura, la parte oral y la de comprensión de las lenguas que se encuentren plasmados en libros.
 
@@ -44,4 +48,4 @@ Desarrollar una aplicación web prototipo que permita comprender el significado 
 * Se podrán seleccionar la lengua de origen y la lengua destino al momento de introducir una palabra.
 * Algunas palabras tendrán una opción que permitirá escuchar su pronunciación.
 * Los usuarios podrán registrarse utilizando Facebook.
-* Los usuarios registrados podrán añadir nuevas palabras, significados o una variación de una palabra o frase existente, siempre y cuando la conozcan.
+* Los usuarios registrados podrán añadir nuevas palabras, significados o una variación de una palabra existente.
