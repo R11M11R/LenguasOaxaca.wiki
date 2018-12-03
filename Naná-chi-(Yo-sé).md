@@ -1,12 +1,12 @@
-# NOMBRE LARGO
+## NOMBRE LARGO
 
 Herramienta de apoyo para complementar el aprendizaje de las lenguas indígenas de Oaxaca
 
-# NOMBRE CORTO
+## NOMBRE CORTO
 
 Naná-chi (Yo sé)
 
-# PROBLEMÁTICA
+## PROBLEMÁTICA
 
 Las lenguas indígenas se encuentran en peligro de desaparecer, según los datos estadísticos de Inegi la tasa de desaparición es más o menos una cada dos semanas. Algunas desaparecen al instante, al morir el único hablante de la lengua.
 
@@ -20,7 +20,7 @@ La Unesco afirma que de las 21 lenguas que se encuentran críticamente amenazada
 
 Se estima que la población indígena mexicana era del 60% en el siglo XIX, del 26% para finales de ese siglo y sólo del 7% en el 2005.
 
-# JUSTIFICACIÓN
+## JUSTIFICACIÓN
 
 La comunicación es muy importante para poder expresarse, en Oaxaca hay muchas leguas y diferentes formas de expresión, en las lenguas hay muchas variantes y las personas de  diferentes regiones muchas veces se les dificulta comunicarse entre sí. Hay personas que salieron de su localidad desde muy temprana edad, en algunas ocasiones quieren recordar la forma en como se dice y se escribe una palabra en su lengua natal o en alguna ocasión regresan a su lugar de origen y quieren comunicarse con las personas de la localidad pero no se acuerdan o no saben completamente lo que podrían decir para poder saludarse.
  
@@ -33,13 +33,13 @@ La aplicación web a desarrollar contribuirá para el fortalecimiento de las len
 Con los datos obtenidos, estos podrán ser utilizados para complementar otros trabajos, podrán ser utilizados para la producción de videos animados para la enseñanza a niños, jóvenes y adultos, entre otras cosas.
 Facilitará la lectura, escritura, la parte oral y la de comprensión de las lenguas que se encuentren plasmados en libros.
 
-# OBJETIVOS
+## OBJETIVOS
 
-## OBJETIVO GENERAL
+### OBJETIVO GENERAL
 
 Desarrollar una aplicación web prototipo que permita comprender el significado de las palabras de las lenguas originarias del estado de Oaxaca.
 
-## OBJETIVOS ESPECÍFICOS
+### OBJETIVOS ESPECÍFICOS
 
 * Diseñar diagrama E-R (Entidad-Relación)
 * Crear la base de datos conforme al diagrama E-R.
@@ -49,3 +49,19 @@ Desarrollar una aplicación web prototipo que permita comprender el significado 
 * Algunas palabras tendrán una opción que permitirá escuchar su pronunciación.
 * Los usuarios podrán registrarse utilizando Facebook.
 * Los usuarios registrados podrán añadir nuevas palabras, significados o una variación de una palabra existente.
+
+## ALCANCES Y LIMITACIONES 
+
+### ALCANCES 
+
+* Dirigido a toda persona que quiera reforzar el significado de las palabras de alguna lengua originaria.
+* Acceso a la plataforma desde cualquier dispositivo que se conecte a internet por medio de un navegador.
+
+### LIMITACIONES
+
+* Solo los que conozcan alguna lengua originaria podrán agregar información a la plataforma (sistema de autenticación).
+* La aplicación web solo contempla las lenguas originarias del estado de Oaxaca que se sigan hablando.
+* Sólo se podrá seleccionar una lengua origen que cuente con un sistema de escritura que utilice los caracteres del alfabeto español (de no ser así éste sólo será seleccionable entre las lenguas destino).
+* El prototipo contará con las siguientes categorías (filtros): 
+* * Saludos y despedidas
+* * Colores
