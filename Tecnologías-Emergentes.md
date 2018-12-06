@@ -1,10 +1,10 @@
 ## NOMBRE LARGO
 
-Herramienta de apoyo para complementar el aprendizaje de las lenguas indígenas de Oaxaca
+Herramienta de apoyo para reforzar el conocimiento de las lenguas indígenas de Oaxaca.
 
 ## NOMBRE CORTO
 
-Naná-chi (Yo sé)
+Shí-no (¿Que dice?)
 
 ## PROBLEMÁTICA
 
@@ -20,24 +20,28 @@ La Unesco afirma que de las 21 lenguas que se encuentran críticamente amenazada
 
 Se estima que la población indígena mexicana era del 60% en el siglo XIX, del 26% para finales de ese siglo y sólo del 7% en el 2005.
 
+Aunque el porcentaje de hablantes ha disminuido en términos porcentuales con respecto a la población total, se ha registrado un crecimiento en el total de hablantes, pasando de 6 millones en 2005 a 6.6 millones en 2010. Sin embargo, a pesar de que la preservación de las lenguas sea un tema que ha ganado importancia, en la práctica se llegan a presentar numerosos obstáculos, uno de ellos es la baja disponibilidad de herramientas de ayuda que tomen en cuenta las variantes de las lenguas existentes.
+
+Una persona que en un primer momento haya hablado una lengua y que haya tenido la necesidad de vivir en una comunidad donde sólo se hable español podría llegar a tener dificultades al querer volver a utilizar su lengua originaria. Aunque en un primer momento no parezca grave, la falta de contacto con ella muchas veces genera que se olvide.
+
+Nosotros buscamos solucionar o al menos mitigar éstos casos creando una herramienta que ayude a recordar al menos las palabras o frases más comunes, tomando en cuenta las distintas variantes que existan.
+
 ## JUSTIFICACIÓN
 
 La comunicación es muy importante para poder expresarse, en Oaxaca hay muchas leguas y diferentes formas de expresión, en las lenguas hay muchas variantes y las personas de  diferentes regiones muchas veces se les dificulta comunicarse entre sí. Hay personas que salieron de su localidad desde muy temprana edad, en algunas ocasiones quieren recordar la forma en como se dice y se escribe una palabra en su lengua natal o en alguna ocasión regresan a su lugar de origen y quieren comunicarse con las personas de la localidad pero no se acuerdan o no saben completamente lo que podrían decir para poder saludarse.
  
 En la actualidad Oaxaca es uno de los estados con mayor crecimiento turístico, algunas zonas turísticas se encuentran en las localidades de Oaxaca, los turistas visitan el lugar pero en cierto modo no tienen idea de cómo comunicarse con las personas de la localidad, ya que algunos de ellos no saben hablar bien el español.
-
 Con la creación de una aplicación web en la que las personas del estado de Oaxaca puedan compartir sus conocimientos de su lengua materna y así otras personas puedan aprender la forma en la que se comunican las comunidades de Oaxaca sería de gran ayuda, tanto para la preservación de dicha lengua como la de ayudar a personas de otras comunidades a comunicarse y no solo eso, esto podría ayudar a los turistas a comunicarse con las personas de las comunidades.
 
-La aplicación web a desarrollar contribuirá para el fortalecimiento de las lenguas indígenas de Oaxaca, permitirá que otras comunidades puedan aprender dichas lenguas indígenas.
+La aplicación web a desarrollar contribuirá para el fortalecimiento de las lenguas indígenas de Oaxaca, será un apoyo a todas esas personas que busquen recordar cómo se dice una palabra o frase en su lengua materna. Esta herramienta también podría ayudar a aquellos que ya se encuentren estudiando alguna lengua y en el mejor de los casos podría dar pie a que una persona se interese (ya sea por mera curiosidad) por una lengua originaria en el estado de Oaxaca.
 
-Con los datos obtenidos, estos podrán ser utilizados para complementar otros trabajos, podrán ser utilizados para la producción de videos animados para la enseñanza a niños, jóvenes y adultos, entre otras cosas.
-Facilitará la lectura, escritura, la parte oral y la de comprensión de las lenguas que se encuentren plasmados en libros.
+Con los datos obtenidos, estos podrán ser utilizados para complementar otros trabajos, podrán ser utilizados para la producción de videos animados para la enseñanza a niños, jóvenes y adultos, entre otras cosas. En el mejor de los casos facilitará la lectura, escritura, la parte oral y la de comprensión de las lenguas que se encuentren plasmados en libros.
 
 ## OBJETIVOS
 
 ### OBJETIVO GENERAL
 
-Desarrollar una aplicación web prototipo que permita comprender el significado de las palabras de las lenguas originarias del estado de Oaxaca.
+Desarrollar una herramienta web colaborativa que ayude a reforzar los conocimientos de una lengua indígena, permitiendo buscar el significado de una palabra o frase común.
 
 ### OBJETIVOS ESPECÍFICOS
 
