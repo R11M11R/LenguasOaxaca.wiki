@@ -4,7 +4,7 @@ Herramienta de apoyo para reforzar el conocimiento de las lenguas indígenas de 
 
 ## NOMBRE CORTO
 
-Shí-no (¿Que dice?)
+Shí lá ni (como se dice)
 
 ## PROBLEMÁTICA
 
