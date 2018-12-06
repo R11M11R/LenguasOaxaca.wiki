@@ -1,3 +1,5 @@
+## Borrador del guión
+
 En la actualidad llegan muchos turistas en nuestro estado de Oaxaca, en algunas ocasiones visitan algunas de las localidades y al menos quieren saludar a las personas de esa comunidad pero desconocen la forma, con la  aplicación Shí lá ni pueden conocer algunos saludos y otras palabras de la lengua de dicha comunidad.
 
 Somos estudiantes de la carrera de Ingeniería en Sistemas Computacionales en el Instituto Tecnológico de Oaxaca y nos comprometemos a desarrollar una aplicación web que ayude a las personas que quieran reforzar sus conocimientos, o simplemente comunicarse. 
