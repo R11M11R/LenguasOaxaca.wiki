@@ -63,7 +63,7 @@ Desarrollar una herramienta web colaborativa que ayude a reforzar los conocimien
 
 * Solo los que conozcan alguna lengua originaria podrán agregar información a la plataforma (sistema de autenticación).
 * La aplicación web solo contempla las lenguas originarias del estado de Oaxaca que se sigan hablando.
-* Sólo se podrá seleccionar una lengua origen que cuente con un sistema de escritura que utilice los caracteres del alfabeto español (de no ser así éste sólo será seleccionable entre las lenguas destino).
+* Sólo se podrá seleccionar una lengua origen que cuente con un sistema de escritura que utilice los caracteres del alfabeto español.
 * El prototipo contará con las siguientes categorías (filtros): 
 * * Saludos y despedidas
 * * Colores
