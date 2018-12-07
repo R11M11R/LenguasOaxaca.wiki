@@ -48,10 +48,9 @@ Desarrollar una herramienta web colaborativa que ayude a reforzar los conocimien
 * Crear la base de datos conforme al diagrama E-R.
 * Diseñar una aplicación web colaborativa con una interfaz amigable.
 * Permitir la selección de una lengua originaria en una determinada población.
-* Se podrán seleccionar la lengua de origen y la lengua destino al momento de introducir una palabra.
 * Algunas palabras tendrán una opción que permitirá escuchar su pronunciación.
 * Los usuarios podrán registrarse utilizando Facebook.
-* Los usuarios registrados podrán añadir nuevas palabras, significados o una variación de una palabra existente.
+* Los usuarios registrados podrán añadir nuevas palabras con su significado.
 
 ## ALCANCES Y LIMITACIONES 
 
