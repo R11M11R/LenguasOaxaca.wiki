@@ -1,6 +1,6 @@
-## Borrador del guión
+## Segundo borrador del guión
 
-En la actualidad llegan muchos turistas en nuestro estado de Oaxaca, en algunas ocasiones visitan algunas de las localidades y al menos quieren saludar a las personas de esa comunidad pero desconocen la forma, con la  aplicación Shí lá ni pueden conocer algunos saludos y otras palabras de la lengua de dicha comunidad.
+Actualmente, muchos turistas llegan al estado de Oaxaca buscando autenticidad en lugar de los paquetes de turismo tradicionales, sin embargo al visitar los pueblos originarios en el estado, desconocen el idioma necesario para poder interactuar con su gente, con la aplicación Shí lá ni pueden conocer algunos saludos y otras palabras de la lengua de dichas comunidades.
 
 Somos estudiantes de la carrera de Ingeniería en Sistemas Computacionales en el Instituto Tecnológico de Oaxaca y nos comprometemos a desarrollar una aplicación web que ayude a las personas que quieran reforzar sus conocimientos, o simplemente comunicarse. 
 
