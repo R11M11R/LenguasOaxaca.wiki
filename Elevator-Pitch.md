@@ -35,7 +35,7 @@ Somos estudiantes de la carrera de Ingeniería en Sistemas Computacionales en el
 
 A diferencia de otros proyectos, nosotros tomamos en cuenta la existencia de distintas variantes de las lenguas originarias en el estado.
 
-Yo, José Antonio vengo de una comunidad que por nombre se le conoce como San Pablo Güilá y busco ayudar a mitigar la desaparición de la lengua materna.
+Yo, José Antonio vengo de una comunidad que por nombre se le conoce como San Pablo Güilá y con mis compañeros buscamos ayudar a mitigar la desaparición de la lengua materna de las localidades de Oaxaca.
 
 Se necesita financiamiento para mejorar la aplicación y también se necesita publicidad para que las personas sepan que hay una herramienta con cual podrán reforzar sus conocimientos. 
 
