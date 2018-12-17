@@ -1,10 +1,10 @@
-## NOMBRE LARGO
+## TÍTULO LARGO
 
 Herramienta de apoyo para reforzar el conocimiento de las lenguas indígenas de Oaxaca.
 
-## NOMBRE CORTO
+## TÍTULO CORTO
 
-Shí lá ni (como se dice)
+Shí lá ni (¿Cómo se dice … ?)
 
 ## PROBLEMÁTICA
 
@@ -34,13 +34,13 @@ En la actualidad Oaxaca es uno de los estados con mayor crecimiento turístico, 
 
 La aplicación a desarrollar contribuirá para el fortalecimiento de las lenguas indígenas de Oaxaca, será un apoyo a todas esas personas que busquen recordar cómo se dice una palabra o frase en su lengua materna. Esta herramienta también podría ayudar a aquellos que ya se encuentren estudiando alguna lengua y en el mejor de los casos, podría dar pie a que una persona se interese (ya sea por mera curiosidad) por una lengua originaria en el estado de Oaxaca.
 
-Con los datos obtenidos, estos podrán ser utilizados para complementar otros trabajos, podrán ser utilizados para la producción de videos animados para la enseñanza a niños, jóvenes y adultos, entre otras cosas. En el mejor de los casos facilitará la lectura, escritura, la parte oral y la comprensión de las lenguas que se encuentren plasmadas en libros.
+Con los datos obtenidos, estos podrían ser utilizados para complementar otros trabajos, podrían ser utilizados para la producción de videos animados para la enseñanza a niños, jóvenes y adultos, entre otras cosas. En el mejor de los casos facilitará la lectura, escritura, la parte oral y la comprensión de las lenguas que se encuentren plasmadas en libros.
 
 ## OBJETIVOS
 
 ### OBJETIVO GENERAL
 
-Desarrollar el prototipo de una aplicación en que ayude a reforzar los conocimientos de una lengua indígena, permitiendo buscar el significado de una palabra o frase común.
+Desarrollar el prototipo de una aplicación que ayude a reforzar los conocimientos de una lengua indígena, permitiendo buscar el significado de una palabra o frase común.
 
 ### OBJETIVOS ESPECÍFICOS
 * Diseñar una aplicación en Android con una interfaz amigable.
@@ -65,6 +65,7 @@ Acceso a la plataforma desde cualquier dispositivo con Android 4.4 o superior.
 * * Colores
 * * Frutas
 * * Familia
+* * Cuerpo humano
 * * Animales
 * * Números
 
@@ -72,6 +73,8 @@ Acceso a la plataforma desde cualquier dispositivo con Android 4.4 o superior.
 
 Utilizaremos una metodología centrada en el usuario, esta metodología tiene cuatro fases, las cuales son:
 
+* Facilidad de aprendizaje, la interfaz a desarrollar ha de funcionar de forma intuitiva, de tal forma que el usuario pueda captar fácilmente el funcionamiento de la aplicación.
+* Los usuarios podrán reforzar sus conocimientos de forma fácil interactuando con los objetos (Frutas y verduras) que encuentren a su alrededor tomando una captura (Foto).
 * Conocer a las personas que utilizarán el producto. En este caso turistas que visiten una región en el estado, personas que busquen recordar o reafirmar sus conocimientos en alguna lengua o incluso personas que por curiosidad se interesen en una lengua del estado de Oaxaca.
 * Saber cuáles son los objetivos que tienen y tendrán los usuarios (y los clientes). En este caso saber cómo se dice una palabra o frase, buscar cómo se dice una palabra o frase en su lengua materna o simplemente saber el significado de una palabra o frase en una lengua del estado de Oaxaca, ya sea para hablar con alguien, para preguntar algo o para reafirmar sus conocimientos acerca de alguna lengua (en el caso que ya sepan o estén aprendiendo).
 * Generar soluciones de diseño.
@@ -79,6 +82,8 @@ Utilizaremos una metodología centrada en el usuario, esta metodología tiene cu
 
 ## DESARROLLO
 
-La codificación se realizará utilizando el IDE (entorno de desarrollo integrado) de Android Studio, esto para que el prototipo pueda funcionar en dispositivos móviles con Android a partir de la versión 4.4.
+Para el desarrollo del prototipo, se utilizó la API de TensorFlow, esta API está basada en redes neuronales de aprendizaje profundo, esta api tiene muchas aplicaciones, algunas de ellas (las que hemos utilizado) son el reconocimiento de formas y patrones (en nuestro caso, números) en el cual, los usuarios al dibujar algún número en la interfaz desarrollada, TensorFlow se encarga de comprender lo dibujado  y la detección de objetos (que utilizamos para reconocer frutas y verduras) por medio de fotografías tomadas a objetos reales.
 
-Se utilizará la API de TensorFlow, esta API está basada en redes neuronales de aprendizaje profundo, dicha API tiene muchas aplicaciones, algunas de ellas (las que usaremos) son el reconocimiento de formas y patrones (en nuestro caso números) y la detección de objetos (que utilizamos para reconocer frutas y verduras).
+La pronunciación de las palabras fueron grabadas por uno de nuestros colaboradores, así como de una persona voluntaria, en la escritura de las palabras el colaborador fue el responsable de realizarlas.
+
+La codificación se realizó  utilizando el IDE (entorno de desarrollo integrado) de Android Studio, esto para que el prototipo pueda funcionar en dispositivos móviles con Android a partir de la versión 4.4. en adelante.
